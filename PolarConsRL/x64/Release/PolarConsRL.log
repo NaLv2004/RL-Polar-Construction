@@ -1,0 +1,230 @@
+﻿  PolarRL.cpp
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(238,13): error C2601: “aligned_free”: 本地函数定义是非法的
+  (编译源文件“PolarRL.cpp”)
+      D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(213,1):
+      此行有一个“{”没有匹配项
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(260,14): error C2601: “aligned_realloc”: 本地函数定义是非法的
+  (编译源文件“PolarRL.cpp”)
+      D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(213,1):
+      此行有一个“{”没有匹配项
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(299,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(299,35): error C2888: “void *conditional_aligned_malloc(size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(304,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(304,25): error C2888: “void *conditional_aligned_malloc<false>(size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(315,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(315,34): error C2888: “void conditional_aligned_free(void *)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(320,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(320,24): error C2888: “void conditional_aligned_free<false>(void *)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(325,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(325,35): error C2888: “void *conditional_aligned_realloc(void *,size_t,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(330,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(330,25): error C2888: “void *conditional_aligned_realloc<false>(void *,size_t,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(342,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(342,32): error C2888: “T *construct_elements_of_array(T *,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(351,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(351,34): error C2888: “void destruct_elements_of_array(T *,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(362,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(363,26): error C2888: “void check_size_for_overflow(size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(373,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(373,32): error C2888: “T *aligned_new(size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(380,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(380,44): error C2888: “T *conditional_aligned_new(size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(390,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(390,34): error C2888: “void aligned_delete(T *,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(399,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(399,46): error C2888: “void conditional_aligned_delete(T *,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(405,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(405,44): error C2888: “T *conditional_aligned_realloc_new(T *,size_t,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(418,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(418,44): error C2888: “T *conditional_aligned_new_auto(size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(429,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(429,44): error C2888: “T *conditional_aligned_realloc_new_auto(T *,size_t,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(441,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(441,46): error C2888: “void conditional_aligned_delete_auto(T *,size_t)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(466,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(467,21): error C2888: “Index first_aligned(const Scalar *,Index)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(493,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(494,21): error C2888: “Index first_multiple(Index,Index)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(501,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(501,1): error C3856: “void *Eigen::internal::aligned_malloc(size_t)”: 符号不是 模板 类
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(503,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(503,27): error C2888: “void smart_copy(const T *,const T *,T *)”: 不能在命名空间“internal”内定义符号
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(505,20): error C2760: 语法错误: 此处出现意外的“<”；应为“声明”
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(505,22): error C2760: 语法错误: 此处出现意外的“,”；应为“;”
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(508,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(508,46): error C3856: “smart_copy_helper”: 符号不是 模板 类
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(508,48): error C2988: 不可识别的模板声明/定义
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(508,48): error C2059: 语法错误:“,”
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(508,55): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(509,26): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(509,33): error C2988: 不可识别的模板声明/定义
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(509,33): error C2143: 语法错误: 缺少“,”(在“*”的前面)
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(509,22): error C2267: “run”: 具有块范围的静态函数非法
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(510,12): error C2065: “target”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(510,20): error C2065: “start”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(510,42): error C2065: “end”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(510,62): error C2065: “start”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(513,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(513,46): error C3856: “smart_copy_helper”: 符号不是 模板 类
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(513,47): error C2374: “T”: 重定义；多次初始化
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(513,48): error C2988: 不可识别的模板声明/定义
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(513,48): error C2059: 语法错误:“,”
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(513,56): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(514,26): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(514,33): error C2988: 不可识别的模板声明/定义
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(514,33): error C2143: 语法错误: 缺少“,”(在“*”的前面)
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(514,22): error C2267: “run”: 具有块范围的静态函数非法
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(515,15): error C2065: “start”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(515,22): error C2065: “end”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(515,27): error C2065: “target”: 未声明的标识符
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(535,9): error C2951: 模板 声明只能在全局、命名空间或类范围内使用
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(535,1): error C3856: “internal”: 符号不是 模板 类
+  (编译源文件“PolarRL.cpp”)
+  
+D:\ChannelCoding\mimo2D1114_NEW\mimo2D1114\mimo2D\eigen3\Eigen\src\Core\util\Memory.h(563,1): error C1506: 无法恢复的块范围错误
+  (编译源文件“PolarRL.cpp”)
+  

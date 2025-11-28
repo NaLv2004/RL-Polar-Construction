@@ -1,0 +1,8 @@
+﻿  PolarRL.cpp
+D:\ChannelCoding\PolarRL\PolarConsRL\PolarConsRL\PolarRL.cpp(225,20): warning C4244: “return”: 从“int”转换到“float”，可能丢失数据
+D:\ChannelCoding\PolarRL\PolarConsRL\PolarConsRL\PolarRL.cpp(229,42): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+D:\ChannelCoding\PolarRL\PolarConsRL\PolarConsRL\PolarRL.cpp(259,29): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\ChannelCoding\PolarRL\PolarConsRL\PolarConsRL\PolarRL.cpp(283,16): warning C4244: “return”: 从“int”转换到“float”，可能丢失数据
+D:\ChannelCoding\PolarRL\PolarConsRL\PolarConsRL\PolarRL.cpp(288,78): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+D:\ChannelCoding\PolarRL\PolarConsRL\PolarConsRL\PolarRL.cpp(302,49): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+  PolarConsRL.vcxproj -> D:\ChannelCoding\PolarRL\PolarConsRL\x64\Debug\PolarConsRL.exe
